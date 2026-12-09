@@ -518,6 +518,16 @@ format:
 
 </details>
 
+#### Other 2026 Papers
+<details open>
+  <summary>Click to expand / collapse</summary>
+
+- [LP-SFT: Keeping Plausible Alternatives Alive in Supervised Fine-Tuning](https://arxiv.org/abs/2607.04733)
+  - Yueyang Wang, Baolong Bi, Shuo Lu, Jingyuan Zhang, Jiajun Shi, Yuxuan Zhang
+  - Key: supervised fine-tuning, local-preserving KL regularization, next-token entropy, pass@1 vs. pass@k
+  - Data Domain: mixed-domain and domain-specific LLM fine-tuning
+</details>
+
 ### 2025
 
 #### NeurIPS 2025
